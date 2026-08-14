@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.68"
+        android:scaleY="0.68"
+        android:translateX="19.2"
+        android:translateY="17.5">
+        <!-- Clean monobank text logo 'mono' -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M18,48 L18,64 L22.5,64 L22.5,53 C22.5,50 24.2,48.5 26.5,48.5 C28.8,48.5 30.5,50 30.5,53 L30.5,64 L35,64 L35,53 C35,50 36.7,48.5 39,48.5 C41.3,48.5 43,50 43,53 L43,64 L47.5,64 L47.5,52 C47.5,47.5 44.5,45 40.5,45 C37.5,45 35,46.5 33.7,48.5 C32.7,46.5 30.2,45 27.2,45 C23.8,45 21,46.8 19.5,49 L19.5,45.5 L18,45.5 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M55,45 C49.5,45 45.5,49.2 45.5,55 C45.5,60.8 49.5,65 55,65 C60.5,65 64.5,60.8 64.5,55 C64.5,49.2 60.5,45 55,45 Z M55,60.8 C52,60.8 50,58.3 50,55 C50,51.7 52,49.2 55,49.2 C58,49.2 60,51.7 60,55 C60,58.3 58,60.8 55,60.8 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M66,45.5 L66,64 L70.5,64 L70.5,53.2 C70.5,50 72.5,48.5 75.2,48.5 C77.8,48.5 79.5,50 79.5,53.2 L79.5,64 L84,64 L84,52 C84,47.5 81,45 76.5,45 C73,45 70,46.8 68.8,49 L68.8,45.5 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M92,45 C86.5,45 82.5,49.2 82.5,55 C82.5,60.8 86.5,65 92,65 C97.5,65 101.5,60.8 101.5,55 C101.5,49.2 97.5,45 92,45 Z M92,60.8 C89,60.8 87,58.3 87,55 C87,51.7 89,49.2 92,49.2 C95,49.2 97,51.7 97,55 C97,58.3 95,60.8 92,60.8 Z" />
+    </group>
+</vector>

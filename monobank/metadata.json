@@ -1,0 +1,6 @@
+{
+  "name": "monobank",
+  "description": "Точна копія додатку monobank з переказами на картку, історією операцій, фірмовим котиком та сповіщеннями.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
